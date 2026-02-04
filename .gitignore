@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Bancos / dados locais
+*.db
+*.sqlite
+data/
+
+# VS Code
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db
